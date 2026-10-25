@@ -1,5 +1,5 @@
 # 💫 About Me
-🔭 I’m currently working on wedding invitation project for my sister.<br>🤝 I’m looking for help with understanding real-world developers problem.<br>🌱 I’m currently learning Python, JavaScript, and a little bit of TypeScript.
+🔭 I’m currently working on wedding invitation project.<br>🤝 I’m looking for help with understanding real-world developers problem.<br>🌱 I’m currently learning Python, JavaScript, C++, and a little bit of TypeScript.
 
 
 ## 🌐 Socials
